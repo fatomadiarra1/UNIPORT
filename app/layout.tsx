@@ -15,22 +15,20 @@ const spaceGrotesk = Space_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'Portfolio | Expert Réseaux, Cybersécurité & Développement Web',
-  description: 'Portfolio professionnel - Spécialiste en maintenance réseaux, cybersécurité et développement web moderne. Solutions digitales sécurisées et performantes.',
-  keywords: ['cybersécurité', 'réseaux', 'développement web', 'React', 'Next.js', 'Cisco', 'Kali Linux'],
-  authors: [{ name: 'Votre Nom' }],
+  title: 'UNIPORT — Un seul portail. Un monde de possibilités.',
+  description:
+    'UNIPORT, la plateforme numérique universelle : IA, développement web & mobile, DevOps, cloud, cybersécurité, data science, formation, emploi, marketplace, finance et plus — réunis dans une expérience unique, rapide et sécurisée.',
+  keywords: ['UNIPORT', 'IA', 'cloud', 'cybersécurité', 'développement', 'DevOps', 'data science', 'marketplace', 'formation', 'fintech'],
+  authors: [{ name: 'UNIPORT' }],
   openGraph: {
-    title: 'Portfolio | Expert Réseaux, Cybersécurité & Développement Web',
-    description: 'Spécialiste en maintenance réseaux, cybersécurité et développement web moderne.',
+    title: 'UNIPORT — Un seul portail. Un monde de possibilités.',
+    description: 'La plateforme numérique universelle : IA, développement, cloud, cybersécurité, formation, finance et plus.',
     type: 'website',
   },
 }
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#f8fafc' },
-    { media: '(prefers-color-scheme: dark)', color: '#0f0f1a' },
-  ],
+  themeColor: '#050816',
   width: 'device-width',
   initialScale: 1,
 }

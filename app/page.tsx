@@ -1,34 +1,30 @@
-"use client"
-
-import { Navigation } from "@/components/navigation"
-import { Hero } from "@/components/sections/hero"
-import { Profile } from "@/components/sections/profile"
-import { Skills } from "@/components/sections/skills"
-import { Experience } from "@/components/sections/experience"
-import { Projects } from "@/components/sections/projects"
-import { CV } from "@/components/sections/cv"
-import { Contact } from "@/components/sections/contact"
-import { Footer } from "@/components/footer"
-import { CustomCursor } from "@/components/custom-cursor"
-import { LoadingScreen } from "@/components/loading-screen"
+import { Navbar } from "@/components/uniport/navbar"
+import { Hero } from "@/components/uniport/hero"
+import { Trending } from "@/components/uniport/trending"
+import { Ecosystem } from "@/components/uniport/ecosystem"
+import { AiSpotlight } from "@/components/uniport/ai-spotlight"
+import { Stats } from "@/components/uniport/stats"
+import { News } from "@/components/uniport/news"
+import { Pricing } from "@/components/uniport/pricing"
+import { Cta } from "@/components/uniport/cta"
+import { SiteFooter } from "@/components/uniport/site-footer"
 import { ParticlesBackground } from "@/components/particles-background"
 
 export default function Home() {
   return (
     <>
-      <LoadingScreen />
-      <CustomCursor />
       <ParticlesBackground />
-      <main className="min-h-screen relative z-10">
-        <Navigation />
+      <Navbar />
+      <main className="relative z-10">
         <Hero />
-        <Profile />
-        <Skills />
-        <Experience />
-        <Projects />
-        <CV />
-        <Contact />
-        <Footer />
+        <Trending />
+        <Ecosystem />
+        <AiSpotlight />
+        <Stats />
+        <News />
+        <Pricing />
+        <Cta />
+        <SiteFooter />
       </main>
     </>
   )
