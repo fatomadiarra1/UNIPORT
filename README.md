@@ -1,35 +1,54 @@
-# Fatoma
+# UNIPORT
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
+> **« Un seul portail. Un monde de possibilités. »**
+>
+> La plateforme numérique universelle : IA, développement web & mobile, DevOps,
+> cloud, cybersécurité, data science, formation, emploi, marketplace, finance,
+> santé, voyage, réseau social, divertissement, actualités, stockage et gestion
+> documentaire — réunis dans une expérience unique, rapide et sécurisée.
 
-## Built with v0
+## Aperçu
 
-This repository is linked to a [v0](https://v0.app) project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to `main` will automatically deploy.
+- **Landing page premium** : hero animé, recherche universelle, assistant IA,
+  écosystème de 20+ modules, actualités, tarifs.
+- **Dashboard futuriste** : barre latérale des 21 modules, zone centrale (stats,
+  graphe d'activité, recommandations IA, accès rapide) et zone droite
+  (notifications, messages, suggestions IA, calendrier, activité).
+- **19 pages de modules** générées statiquement, avec démos interactives (chat IA,
+  éditeur de code, SOC).
+- **Auth UI** : e-mail, OAuth (Google/GitHub), WebAuthn.
 
-[Continue working on v0 →](https://v0.app/chat/projects/prj_BJxam3SgEu2clrkBbVD7JN3URCUN)
+## Design system
 
-## Getting Started
+| Rôle | Couleur |
+|------|---------|
+| Fond principal | `#050816` |
+| Fond secondaire | `#0F172A` |
+| Primaire (cyan) | `#00E5FF` |
+| Secondaire (vert) | `#00FF99` |
+| Texte | `#FFFFFF` |
 
-First, run the development server:
+Effets : glassmorphism, dégradés premium, particules, animations fluides
+(Framer Motion), micro-interactions, cartes interactives, responsive.
+
+## Stack
+
+Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 ·
+Framer Motion · Recharts · shadcn/ui.
+
+## Démarrage
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
+pnpm install
+pnpm dev      # http://localhost:3000
+pnpm build    # build de production
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Routes principales : `/` (landing), `/dashboard`, `/dashboard/<module>`,
+`/auth/login`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Documentation
 
-## Learn More
-
-To learn more, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
-
-<a href="https://v0.app/chat/api/kiro/clone/fatomadiarra1/Fatoma" alt="Open in Kiro"><img src="https://pdgvvgmkdvyeydso.public.blob.vercel-storage.com/open%20in%20kiro.svg?sanitize=true" /></a>
+Les livrables d'ingénierie (analyse fonctionnelle, architecture, microservices,
+schéma BDD, API, sécurité, déploiement cloud, scalabilité 100M utilisateurs)
+sont dans [`docs/`](./docs/README.md).
